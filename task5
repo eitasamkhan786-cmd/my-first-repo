@@ -1,0 +1,31 @@
+import random
+
+secret = random.randint(1, 100)
+attempts = 0
+
+while attempts < 7:
+    guess = int(input("Guess a number (1-100): "))
+
+    if guess < 1 or guess > 100:
+        print("Enter a number between 1 and 100")
+        continue
+
+    attempts += 1
+
+    if guess == secret:
+        print("Correct Guess!")
+
+        if attempts == 1:
+            print("Perfect Score!")
+
+        break
+
+    elif guess < secret:
+        print("Secret number is higher")
+
+    else:
+        print("Secret number is lower")
+
+if attempts == 7 and guess != secret:
+    print("You failed!")
+    print("Secret number was:", secret)

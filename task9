@@ -1,0 +1,29 @@
+n = int(input("Enter number of terms: "))
+
+if n < 1:
+    print("Invalid number of terms")
+
+else:
+    a = 0
+    b = 1
+    total = 0
+    even = 0
+    odd = 0
+
+    for i in range(n):
+        print(a, end=" ")
+
+        total += a
+
+        if a % 2 == 0:
+            even += 1
+        else:
+            odd += 1
+
+        c = a + b
+        a = b
+        b = c
+
+    print("\nSum:", total)
+    print("Even terms:", even)
+    print("Odd terms:", odd)

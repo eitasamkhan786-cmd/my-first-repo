@@ -1,0 +1,40 @@
+count_even = 0
+count_odd = 0
+total = 0
+count = 0
+largest = 0
+
+while True:
+    num = int(input("Enter a number (0 to stop): "))
+
+    if num == 0:
+        break
+
+    if num < 0:
+        print("Negative number ignored")
+        continue
+
+    if num % 2 == 0:
+        print("Even Number")
+        count_even += 1
+    else:
+        print("Odd Number")
+        count_odd += 1
+
+    total += num
+    count += 1
+
+    if num > largest:
+        largest = num
+
+if count == 0:
+    print("No positive numbers entered")
+
+else:
+    average = total / count
+
+    print("Even Numbers:", count_even)
+    print("Odd Numbers:", count_odd)
+    print("Largest Number:", largest)
+    print("Sum:", total)
+    print("Average:", average)

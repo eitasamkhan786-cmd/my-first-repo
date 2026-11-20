@@ -1,0 +1,24 @@
+stock = 100
+sold = 0
+
+while stock > 0:
+    quantity = int(input("Enter quantity sold (-1 to stop): "))
+
+    if quantity == -1:
+        break
+
+    if quantity <= 0:
+        print("Invalid quantity")
+        continue
+
+    if quantity > stock:
+        print("Not enough stock")
+        continue
+
+    stock -= quantity
+    sold += quantity
+
+    print("Remaining Stock:", stock)
+
+print("Total Units Sold:", sold)
+print("Remaining Stock:", stock)
